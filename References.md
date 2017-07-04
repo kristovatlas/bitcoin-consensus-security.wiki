@@ -30,7 +30,7 @@
   * Author: Matthew Vilim, Henry Duwe, Rakesh Kumar
   * Date: 2016
 
-## Full-node Economics and Incenvtizes
+## Full-node Economics and Incentives
 * [bitcoin-dev] Incentives to run full nodes
   * Link: https://lists.linuxfoundation.org/pipermail/bitcoin-dev/2015-August/010343.html http://archive.is/4KMpQ
   * Author: Peter Todd
