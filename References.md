@@ -30,6 +30,12 @@
   * Author: Matthew Vilim, Henry Duwe, Rakesh Kumar
   * Date: 2016
 
+## Mining Attacks and Incentives
+* On Subversive Miner Strategies and Block Withholding Attack in Bitcoin Digital Currency
+  * Link: https://arxiv.org/abs/1402.1718 http://archive.is/J11ZB
+  * Author: Nicolas T. Courtois, Lear Bahack
+  * Date: 2014/12/02
+
 ## Full-node Economics and Incentives
 * [bitcoin-dev] Incentives to run full nodes
   * Link: https://lists.linuxfoundation.org/pipermail/bitcoin-dev/2015-August/010343.html http://archive.is/4KMpQ
