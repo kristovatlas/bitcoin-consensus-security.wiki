@@ -25,6 +25,16 @@
   * Link: https://www.cryptocoinsnews.com/approximate-hardware-bigger-bitcoin-mining-profits/ http://archive.is/6nKBt
   * Author: Donna Rodgers, Rakesh Kumar
   * Date: 2016/02/13
+* Approximate Bitcoin Mining
+  * Link: http://rakeshk.crhc.illinois.edu/dac_16_cam.pdf http://archive.is/ryQRt
+  * Author: Matthew Vilim, Henry Duwe, Rakesh Kumar
+  * Date: 2016
+
+## Full-node Economics and Incenvtizes
+* [bitcoin-dev] Incentives to run full nodes
+  * Link: https://lists.linuxfoundation.org/pipermail/bitcoin-dev/2015-August/010343.html http://archive.is/4KMpQ
+  * Author: Peter Todd
+  * Date: 2015/08/17
 
 ## Format
 
