@@ -11,10 +11,20 @@
   * Link: https://bitcoinmagazine.com/articles/problems-associated-with-bitcoin-mining-centralization-may-be-overstated-1474917259/ http://archive.is/GkmhU
   * Author: Kyle Torpey
   * Date: 2016/09/26
+* [bitcoin-dev] Bitcoin threat modelling thread
+  * Link: https://lists.linuxfoundation.org/pipermail/bitcoin-dev/2015-September/010978.html http://archive.is/jwhQh
+  * Author: Mike Hearn and others
+  * Date: 2015/09/10
 * On Mining
   * Link: https://bitcoinmagazine.com/articles/mining-2-1403298609/ http://archive.is/MKzCN
   * Author: Vitalik Buterin
   * Date: 2014/06/20
+
+## Mining Economics
+* Approximate Hardware Design and Bigger Bitcoin Mining Profits
+  * Link: https://www.cryptocoinsnews.com/approximate-hardware-bigger-bitcoin-mining-profits/ http://archive.is/6nKBt
+  * Author: Donna Rodgers, Rakesh Kumar
+  * Date: 2016/02/13
 
 ## Format
 
