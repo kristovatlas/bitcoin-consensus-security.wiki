@@ -15,6 +15,10 @@
   * Link: https://lists.linuxfoundation.org/pipermail/bitcoin-dev/2015-September/010978.html http://archive.is/jwhQh
   * Author: Mike Hearn and others
   * Date: 2015/09/10
+* Measuring Decentralization
+  * Link: http://www.truthcoin.info/blog/measuring-decentralization/ http://archive.is/3tcdu
+  * Author: Paul Sztorc ("Truthcoin")
+  * Date: 2015/09/09
 * On Mining
   * Link: https://bitcoinmagazine.com/articles/mining-2-1403298609/ http://archive.is/MKzCN
   * Author: Vitalik Buterin
