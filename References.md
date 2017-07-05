@@ -75,6 +75,10 @@
   * Link: http://hackingdistributed.com/2014/12/03/the-miners-dilemma/ http://archive.is/TxpVM
   * Author: Ittay Eyal
   * Date: 2014/12/03
+* On Subversive Miner Strategies and Block Withholding Attack in Bitcoin Digital Currency
+  * Link: https://arxiv.org/abs/1402.1718 http://archive.is/J11ZB
+  * Author: Nicolas T. Courtois, Lear Bahack
+  * Date: 2014/12/02
 * How to Disincentivize Large Bitcoin Mining Pools
   * Link: http://hackingdistributed.com/2014/06/18/how-to-disincentivize-large-bitcoin-mining-pools/ http://archive.is/RLZrY
   * Author: Ittay Eyal, Emin Gün Sirer
@@ -91,11 +95,14 @@
   * Link: http://hackingdistributed.com/2014/01/01/btc-guild-selfish-mining/ http://archive.is/hbrSH
   * Author: Ittay Eyal and Emin Gün Sirer
   * Date: 2014/01/01
-
-* On Subversive Miner Strategies and Block Withholding Attack in Bitcoin Digital Currency
-  * Link: https://arxiv.org/abs/1402.1718 http://archive.is/J11ZB
-  * Author: Nicolas T. Courtois, Lear Bahack
-  * Date: 2014/12/02
+* Response to Feedback on Selfish Mining
+  * Link: http://hackingdistributed.com/2013/11/14/response-to-feedback-on-selfish-mining/ http://archive.is/5B5gP
+  * Author: Ittay Eyal, Emin Gün Sirer
+  * Date: 2013/11/14
+* Some Frequently Asked Questions on Selfish Mining
+  * Link: http://hackingdistributed.com/2013/11/05/faq-selfish-mining/ http://archive.is/Xvms9
+  * Author: Ittay Eyal, Emin Gün Sirer
+  * Date: 2013/11/05
 * Bitcoin Is Broken
   * Link: http://hackingdistributed.com/2013/11/04/bitcoin-is-broken/ http://archive.is/AX7TI
   * Author: Ittay Eyal, Emin Gün Sirer
