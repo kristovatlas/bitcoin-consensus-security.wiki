@@ -19,6 +19,10 @@
   * Link: http://www.truthcoin.info/blog/measuring-decentralization/ http://archive.is/3tcdu
   * Author: Paul Sztorc ("Truthcoin")
   * Date: 2015/09/09
+* Active Decentralization
+  * Link: http://www.truthcoin.info/blog/active-decentralization/ http://archive.is/zfbBW
+  * Author: Paul Sztorc ("Truthcoin")
+  * Date: 2014/11/09
 * On Mining
   * Link: https://bitcoinmagazine.com/articles/mining-2-1403298609/ http://archive.is/MKzCN
   * Author: Vitalik Buterin
