@@ -77,6 +77,10 @@
   * Link: http://www.truthcoin.info/blog/pow-cheapest/ http://archive.is/CPKzL
   * Author: Paul Sztorc ("Truthcoin")
   * Date: 2015/08/04
+* Long Live Proof-of-Work, Long Live Mining
+  * Link: http://www.truthcoin.info/blog/pow-and-mining/ http://archive.is/AjMvD
+  * Author: Paul Sztorc ("Truthcoin")
+  * Date: 2014/11/16
 
 ## Format
 
