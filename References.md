@@ -79,6 +79,10 @@
   * Link: http://hackingdistributed.com/2014/06/18/how-to-disincentivize-large-bitcoin-mining-pools/ http://archive.is/RLZrY
   * Author: Ittay Eyal, Emin Gün Sirer
   * Date: 2014/06/18
+* How A Mining Monopoly Can Attack Bitcoin
+  * Link: http://hackingdistributed.com/2014/06/16/how-a-mining-monopoly-can-attack-bitcoin/ http://archive.is/TO8Ix
+  * Author: Ittay Eyal, Emin Gün Sirer
+  * Date: 2014/06/16
 
 * On Subversive Miner Strategies and Block Withholding Attack in Bitcoin Digital Currency
   * Link: https://arxiv.org/abs/1402.1718 http://archive.is/J11ZB
