@@ -87,6 +87,10 @@
   * Link: http://hackingdistributed.com/2014/01/15/detecting-selfish-mining/ http://archive.is/cAZ0G
   * Author: Ittay Eyal, Emin Gün Sirer
   * Date: 2014/01/15
+* BTC Guild Gets Lucky
+  * Link: http://hackingdistributed.com/2014/01/01/btc-guild-selfish-mining/ http://archive.is/hbrSH
+  * Author: Ittay Eyal and Emin Gün Sirer
+  * Date: 2014/01/01
 
 * On Subversive Miner Strategies and Block Withholding Attack in Bitcoin Digital Currency
   * Link: https://arxiv.org/abs/1402.1718 http://archive.is/J11ZB
