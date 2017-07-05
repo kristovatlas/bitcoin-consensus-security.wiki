@@ -1,4 +1,8 @@
 ## Mining (De-) centralization
+* State of the Bitcoin Network
+  * Link: http://hackingdistributed.com/2017/02/15/state-of-the-bitcoin-network/ http://archive.is/bor9C
+  * Author: Adem Efe Gencer, Emin Gün Sirer
+  * Date: 2017/02/15
 * Mining - Threat Model and Equilibrium Analysis
   * Link: http://www.truthcoin.info/blog/mining-threat-equilibrium/ http://archive.is/u9OeD
   * Author: Paul Sztorc ("Truthcoin")
