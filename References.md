@@ -31,6 +31,18 @@
   * Date: 2016
 
 ## Mining Attacks and Incentives
+* Block Withholding -- An Inventive Bitcoin Mining Strategy
+  * Link: http://www.truthcoin.info/images/bitcoin-mining-block-withholding.txt http://archive.is/YByp2
+  * Author: Paul Sztorc ("Truthcoin")
+  * Date: 2017?
+* [bitcoin-dev] We need to fix the block withholding attack (reply)
+  * Link: https://lists.linuxfoundation.org/pipermail/bitcoin-dev/2015-December/012108.html http://archive.is/BNtYp
+  * Author: Ittay Eyal
+  * Date: 2015/12/25
+* [bitcoin-dev] We need to fix the block withholding attack
+  * Link: https://lists.linuxfoundation.org/pipermail/bitcoin-dev/2015-December/012046.html http://archive.is/6WQvA
+  * Author: Peter Todd
+  * Date: 2015/12/19
 * On Subversive Miner Strategies and Block Withholding Attack in Bitcoin Digital Currency
   * Link: https://arxiv.org/abs/1402.1718 http://archive.is/J11ZB
   * Author: Nicolas T. Courtois, Lear Bahack
