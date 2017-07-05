@@ -39,6 +39,10 @@
   * Date: 2016
 
 ## Mining Attacks and Incentives
+* Hijacking Bitcoin: Routing Attacks on Cryptocurrencies
+  * Link: http://hackingdistributed.com/2017/05/01/bgp-attacks-on-btc/
+  * Author: Maria Apostolaki, Aviv Zohar, Laurent Vanbever
+  * Date: 2017/05/01
 * Block Withholding -- An Inventive Bitcoin Mining Strategy
   * Link: http://www.truthcoin.info/images/bitcoin-mining-block-withholding.txt http://archive.is/YByp2
   * Author: Paul Sztorc ("Truthcoin")
