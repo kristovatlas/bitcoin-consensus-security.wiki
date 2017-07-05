@@ -58,6 +58,16 @@
   * Author: Peter Todd
   * Date: 2015/08/17
 
+## Fork Terminology
+* Better Fork Terminology
+  * Link: http://www.truthcoin.info/blog/protocol-upgrade-terminology/ http://archive.is/wApE2
+  * Author: Paul Sztorc ("Truthcoin")
+  * Date: 2016/12/05
+* A Brief History of Bitcoin Forks
+  * Link: http://www.kristovatlas.com/a-brief-history-of-bitcoin-forks/ http://archive.is/iRkvc
+  * Author: Kristov Atlas
+  * 2016/02/26
+
 ## Format
 
 * Title w/ hyperlink to individual wiki page
