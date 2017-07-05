@@ -83,6 +83,10 @@
   * Link: http://hackingdistributed.com/2014/06/16/how-a-mining-monopoly-can-attack-bitcoin/ http://archive.is/TO8Ix
   * Author: Ittay Eyal, Emin Gün Sirer
   * Date: 2014/06/16
+* How to Detect Selfish Miners
+  * Link: http://hackingdistributed.com/2014/01/15/detecting-selfish-mining/ http://archive.is/cAZ0G
+  * Author: Ittay Eyal, Emin Gün Sirer
+  * Date: 2014/01/15
 
 * On Subversive Miner Strategies and Block Withholding Attack in Bitcoin Digital Currency
   * Link: https://arxiv.org/abs/1402.1718 http://archive.is/J11ZB
