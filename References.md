@@ -15,6 +15,10 @@
   * Link: https://bitcoinmagazine.com/articles/problems-associated-with-bitcoin-mining-centralization-may-be-overstated-1474917259/ http://archive.is/GkmhU
   * Author: Kyle Torpey
   * Date: 2016/09/26
+* On Scaling Decentralized Blockchains (A Position Paper)
+  * Link: https://link.springer.com/chapter/10.1007/978-3-662-53357-4_8 http://fc16.ifca.ai/bitcoin/papers/CDE+16.pdf http://archive.is/2ecnO
+  * Author: Kyle Croman, Christian Decker, Ittay Eyal, Adem Efe Gencer, Ari Juels, Ahmed Kosba, Andrew Miller, Prateek Saxena, Elaine Shi, Emin Gün Sirer, Dawn Song, Roger Wattenhofer
+  * Date: 2016/08/31
 * [bitcoin-dev] Bitcoin threat modelling thread
   * Link: https://lists.linuxfoundation.org/pipermail/bitcoin-dev/2015-September/010978.html http://archive.is/jwhQh
   * Author: Mike Hearn and others
