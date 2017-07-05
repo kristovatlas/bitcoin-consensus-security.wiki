@@ -47,6 +47,10 @@
   * Link: https://arxiv.org/abs/1402.1718 http://archive.is/J11ZB
   * Author: Nicolas T. Courtois, Lear Bahack
   * Date: 2014/12/02
+* Bitcoin Is Broken
+  * Link: http://hackingdistributed.com/2013/11/04/bitcoin-is-broken/ http://archive.is/AX7TI
+  * Author: Ittay Eyal, Emin Gün Sirer
+  * Date: 2013/11/04
 
 ## Full-node Economics and Incentives
 * [bitcoin-dev] Incentives to run full nodes
