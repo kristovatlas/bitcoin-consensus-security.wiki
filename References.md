@@ -134,6 +134,25 @@
   * Author: Paul Sztorc ("Truthcoin")
   * Date: 2014/11/16
 
+
+## Unsorted
+* Overview of Security Concerns (Scaling Bitcoin Montreal 2015)
+  * Link: TODO
+  * Author: Peter Todd
+  * Date: 2015/09/12
+* Mathematical Modeling and Spherical Cows (Scaling Bitcoin Montreal 2015)
+  * Link: TODO
+  * Author: Bram Cohen, Patrick Strateman
+  * Date: 2015/09/12
+* Threat Models and Boogeymen (Scaling Bitcoin Montreal 2015)
+  * Link: TODO
+  * Author: Peter Todd, Andrew Poelstra
+  * Date: 2015/09/12
+* Validation Costs and Incentives  (Scaling Bitcoin Montreal 2015)
+  * Link: TODO
+  * Author: Eric Lombrozo
+  * Date: 2015/09/13
+
 ## Format
 
 * Title w/ hyperlink to individual wiki page
