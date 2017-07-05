@@ -67,6 +67,11 @@
   * Link: https://lists.linuxfoundation.org/pipermail/bitcoin-dev/2015-December/012046.html http://archive.is/6WQvA
   * Author: Peter Todd
   * Date: 2015/12/19
+* A Transaction Fee Market Exists Without a Block Size Limit
+  * Link: https://www.bitcoinunlimited.info/resources/feemarket.pdf http://archive.is/i8h6s
+  * Author: Peter R. Rizun
+  * Date: 2015/08/04
+
 * On Subversive Miner Strategies and Block Withholding Attack in Bitcoin Digital Currency
   * Link: https://arxiv.org/abs/1402.1718 http://archive.is/J11ZB
   * Author: Nicolas T. Courtois, Lear Bahack
