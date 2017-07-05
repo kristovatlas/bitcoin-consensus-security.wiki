@@ -71,6 +71,14 @@
   * Link: https://www.bitcoinunlimited.info/resources/feemarket.pdf http://archive.is/i8h6s
   * Author: Peter R. Rizun
   * Date: 2015/08/04
+* The Miner's Dilemma
+  * Link: http://hackingdistributed.com/2014/12/03/the-miners-dilemma/ http://archive.is/TxpVM
+  * Author: Ittay Eyal
+  * Date: 2014/12/03
+* How to Disincentivize Large Bitcoin Mining Pools
+  * Link: http://hackingdistributed.com/2014/06/18/how-to-disincentivize-large-bitcoin-mining-pools/ http://archive.is/RLZrY
+  * Author: Ittay Eyal, Emin Gün Sirer
+  * Date: 2014/06/18
 
 * On Subversive Miner Strategies and Block Withholding Attack in Bitcoin Digital Currency
   * Link: https://arxiv.org/abs/1402.1718 http://archive.is/J11ZB
