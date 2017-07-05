@@ -72,6 +72,12 @@
   * Author: Kristov Atlas
   * 2016/02/26
 
+## Proof-of-X
+* Nothing is Cheaper than Proof of Work
+  * Link: http://www.truthcoin.info/blog/pow-cheapest/ http://archive.is/CPKzL
+  * Author: Paul Sztorc ("Truthcoin")
+  * Date: 2015/08/04
+
 ## Format
 
 * Title w/ hyperlink to individual wiki page
