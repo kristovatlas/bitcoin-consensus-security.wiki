@@ -51,10 +51,18 @@
   * Link: http://www.truthcoin.info/images/bitcoin-mining-block-withholding.txt http://archive.is/YByp2
   * Author: Paul Sztorc ("Truthcoin")
   * Date: 2017?
+* Scaling Bitcoin with Secure Hardware
+  * Link: http://hackingdistributed.com/2016/12/22/scaling-bitcoin-with-secure-hardware/ http://archive.is/ATvLC
+  * Author: Joshua Lind, Ittay Eyal, Peter Pietzuch, Emin Gün Sirer
+  * Date: 2016/12/22
 * [bitcoin-dev] We need to fix the block withholding attack (reply)
   * Link: https://lists.linuxfoundation.org/pipermail/bitcoin-dev/2015-December/012108.html http://archive.is/BNtYp
   * Author: Ittay Eyal
   * Date: 2015/12/25
+* No Such Thing as Developing a Fee Market
+  * Link: http://hackingdistributed.com/2015/12/23/bitcoin-fee-market/ http://archive.is/PC2IG
+  * Author: Emin Gün Sirer
+  * Date: 2015/12/23
 * [bitcoin-dev] We need to fix the block withholding attack
   * Link: https://lists.linuxfoundation.org/pipermail/bitcoin-dev/2015-December/012046.html http://archive.is/6WQvA
   * Author: Peter Todd
