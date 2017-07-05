@@ -59,6 +59,10 @@
   * Link: http://hackingdistributed.com/2016/12/22/scaling-bitcoin-with-secure-hardware/ http://archive.is/ATvLC
   * Author: Joshua Lind, Ittay Eyal, Peter Pietzuch, Emin Gün Sirer
   * Date: 2016/12/22
+* Towards Massive On-Chain Scaling: Block Propagation Results With Xthin
+  * Link: https://medium.com/@peter_r/towards-massive-on-chain-scaling-block-propagation-results-with-xthin-5145c9648426 http://archive.is/YVr2n
+  * Author: Peter R. Rizun
+  * Date: 2016/06/13
 * [bitcoin-dev] We need to fix the block withholding attack (reply)
   * Link: https://lists.linuxfoundation.org/pipermail/bitcoin-dev/2015-December/012108.html http://archive.is/BNtYp
   * Author: Ittay Eyal
@@ -160,6 +164,10 @@
   * Link: TODO
   * Author: Arthur Gervais
   * Date: 2015/12/05
+* The Blocksize Olympics
+  * Link: TODO
+  * Author: Jonathan Toomim
+  * Date: 2015 ?
 
 ## Format
 
