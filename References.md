@@ -152,6 +152,10 @@
   * Link: TODO
   * Author: Eric Lombrozo
   * Date: 2015/09/13
+* Tampering with the delivery of blocks and transactions in Bitcoin (Scaling Bitcoin Hong Kong 2015)
+  * Link: TODO
+  * Author: Arthur Gervais
+  * Date: 2015/12/05
 
 ## Format
 
