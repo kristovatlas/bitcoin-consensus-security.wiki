@@ -74,3 +74,5 @@ TODO
 ## Links to Discussion
 
 * https://www.reddit.com/r/Bitcoin/comments/5u85ou/state_of_the_bitcoin_network_hacking_distributed/ http://archive.is/6i2Lm
+  * Good question: "What I'd like to know is whether the change in the median bandwidth of the nodes is due to relative increase in the number of nodes provisioned in datacenters or a relative decrease due to attrition of non-datacenter nodes. Do the authors have a theory?"
+  * [Response](https://twitter.com/el33th4xor/status/831935652409139204): "good question, we are looking at it. we have no conjecture as of now."
