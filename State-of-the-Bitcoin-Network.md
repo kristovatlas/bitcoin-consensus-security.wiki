@@ -5,6 +5,10 @@
 
 ***
 
+## TL;DR
+
+TODO
+
 ## Intro
 
 * Observation: A sample of Bitcoin P2P peers which have relevant open ports indicates about 5,743 such nodes on January 9, 2017.
@@ -49,3 +53,17 @@
   * Comment: Some costs to nodes and miners do not scale linearly, such as quadratic hashing of transaction inputs.
 * Observation: This study measured the entire P2P network, but it's possible that the capacity of miners did not increase the same way as the rest of the network between 2016 and 2017.
 * Observation: Provisioned bandwidth is only one of several possible metrics that could help to determine "safe" block sizes while maintaining other status quos.
+
+## P2P Latency
+
+TODO
+
+## Stale Peers
+
+TODO
+
+## Distribution of Mining Power
+
+TODO
+
+## Conclusions
