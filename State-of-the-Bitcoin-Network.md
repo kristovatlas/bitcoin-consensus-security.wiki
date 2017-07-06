@@ -24,7 +24,7 @@ TODO
 * Claim: Provisioned bandwidth forms the bottleneck for a bitcoin peer to receive/transmit blocks, transactions, and corresponding metadata.
 * Observation: Higher provisioned bandwidth lets miners propagate/collect blocks to/from the network faster.
 * Claim: Adem and Emin measured provisioned bandwidth as follows:
-  * Request a large number of blocks from each Bitcoin P2P peer
+  * Request a large number of [full](https://twitter.com/el33th4xor/status/831932608900526080) (uncompressed) blocks from each Bitcoin P2P peer
   * Divide the time into epochs 
   * For each epoch, measuring the bandwidth either until all requested data is received or a predefined timeout is reached.
 
