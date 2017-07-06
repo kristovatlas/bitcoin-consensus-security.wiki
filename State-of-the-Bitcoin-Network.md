@@ -81,3 +81,7 @@ TODO
 
 * [Nielsen's Law of Internet bandwidth](https://www.nngroup.com/articles/law-of-bandwidth/) states that: a high-end user's connection speed grows by 50% per year
 * [Average U.S. Internet speed more than tripled from 2011 to 2016](http://bgr.com/2016/01/02/us-internet-speeds-average/)
+
+## Criticisms
+
+TODO
