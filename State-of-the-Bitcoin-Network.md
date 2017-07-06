@@ -76,3 +76,8 @@ TODO
 * https://www.reddit.com/r/Bitcoin/comments/5u85ou/state_of_the_bitcoin_network_hacking_distributed/ http://archive.is/6i2Lm
   * Good question: "What I'd like to know is whether the change in the median bandwidth of the nodes is due to relative increase in the number of nodes provisioned in datacenters or a relative decrease due to attrition of non-datacenter nodes. Do the authors have a theory?"
   * [Response](https://twitter.com/el33th4xor/status/831935652409139204): "good question, we are looking at it. we have no conjecture as of now."
+
+## Relevant Outside Observations & Phenomena
+
+* [Nielsen's Law of Internet bandwidth](https://www.nngroup.com/articles/law-of-bandwidth/) states that: a high-end user's connection speed grows by 50% per year
+* [Average U.S. Internet speed more than tripled from 2011 to 2016](http://bgr.com/2016/01/02/us-internet-speeds-average/)
