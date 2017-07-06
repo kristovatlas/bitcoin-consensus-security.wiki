@@ -68,3 +68,9 @@ TODO
 TODO
 
 ## Conclusions
+
+TODO
+
+## Links to Discussion
+
+* https://www.reddit.com/r/Bitcoin/comments/5u85ou/state_of_the_bitcoin_network_hacking_distributed/
