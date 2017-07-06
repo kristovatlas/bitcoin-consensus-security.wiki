@@ -172,8 +172,8 @@
 ## Format
 
 * Title w/ hyperlink to individual wiki page
-  * Link: <the link>
-  * Author: <the author>
-  * Date: <date of publication>
+  * Link: (the link)
+  * Author: (the author)
+  * Date: (date of publication)
 
 _Each item within a particular H2 header should be sorted by publication date from newest to oldest._
