@@ -53,6 +53,7 @@ TODO
   * Comment: Some costs to nodes and miners do not scale linearly, such as quadratic hashing of transaction inputs.
 * Observation: This study measured the entire P2P network, but it's possible that the capacity of miners did not increase the same way as the rest of the network between 2016 and 2017.
 * Observation: Provisioned bandwidth is only one of several possible metrics that could help to determine "safe" block sizes while maintaining other status quos.
+  * Comment: [Bandwidth and latency are the two critical metrics that affect speed.](https://twitter.com/el33th4xor/status/831891381358518272)
 
 ## P2P Latency
 
