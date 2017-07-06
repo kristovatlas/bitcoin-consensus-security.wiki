@@ -11,8 +11,7 @@
 
 ![Node distribution](http://hackingdistributed.com/images/2017-bitcoin/node-distribution.png)
 
-* Claim: Adem and Emin have collected data about the Bitcoin network over time.
-* Claim: Their measurement network is global and spans 5 continents
+* Claim: Adem and Emin have collected data about the Bitcoin network over time using a global network of machines spanning 5 continents.
 
 ## Provisioned Bandwidth
 
