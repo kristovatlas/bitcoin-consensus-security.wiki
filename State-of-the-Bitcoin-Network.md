@@ -27,7 +27,7 @@
 ![Estimated provisioned bandwidth](http://hackingdistributed.com/images/2017-bitcoin/ipv4MaxEpochBw.png)
 
 * Claim: The following patterns were observed for provisioned bandwidth, as shown in the above chart:
-  * Large numbers of nodes had approx. 10 Mbit/s lower bound bandwidth capacity -- probably home user
+  * Large numbers of nodes had approx. 10 Mbit/s lower bound bandwidth capacity -- probably residential connections
   * Large numbers of nodes had approx. 100 MBit/s lower bound bandwidth capacity -- probably Amazon EC2 instances
   * Most nodes had approx. 5 MBit/s lower bound bandwidth capacity
   * Only about 10% of the nodes have a capacity under 5 Mbit/s
