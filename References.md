@@ -41,6 +41,10 @@
   * Date: 2014/06/20
 
 ## Mining Economics
+* Monopoly without a Monopolist: An Economic Analysis of the Bitcoin Payment System
+  * Link: http://www.columbia.edu/~jl4130/BTC.pdf http://archive.is/bO4XX
+  * Author: Gur Hubermanm Jacob D. Leshno, Ciamac Moallemi
+  * Date: 2017/08/24
 * Approximate Hardware Design and Bigger Bitcoin Mining Profits
   * Link: https://www.cryptocoinsnews.com/approximate-hardware-bigger-bitcoin-mining-profits/ http://archive.is/6nKBt
   * Author: Donna Rodgers, Rakesh Kumar
