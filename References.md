@@ -180,6 +180,22 @@
   * Link: TODO
   * Author: Jonathan Toomim
   * Date: 2015 ?
+* Re: [Bitcoin-development] Block Size Increase
+  * Link: https://www.mail-archive.com/bitcoin-development@lists.sourceforge.net/msg07466.html http://archive.is/luuLM
+  * Author: Pieter Wuille
+  * Date: 2015/05/07
+* Re: [Bitcoin-development] Block Size Increase
+  * Link: https://www.mail-archive.com/bitcoin-development@lists.sourceforge.net/msg07472.html http://archive.is/laqZE
+  * Author: Wladimir J. van der Laan
+  * Date: 2015/05/07
+* Information Propagation in the Bitcoin Network
+  * Link: http://www.tik.ee.ethz.ch/file/49318d3f56c1d525aabf7fda78b23fc0/p2p2013_041.pdf http://archive.is/ClET6
+  * Author: Christian Decker, Roger Wattenhofer
+  * Date: 2013
+* The Economics of Bitcoin Transaction Fees
+  * Link: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2400519 http://archive.is/kTnjz
+  * Author: Nicolas Houy
+  * Date: 2014/02/24
 
 ## Format
 
