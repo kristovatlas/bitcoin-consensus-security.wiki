@@ -1,7 +1,7 @@
-**Title:** Quantifying Decentralization
-**Author:** Balaji S. Srinivasan, Leland Lee
-**Link:** https://news.21.co/quantifying-decentralization-e39db233c28e http://archive.is/EOYn8
-**Date:** 2017/07/27
+**Title:** Quantifying Decentralization  
+**Author:** Balaji S. Srinivasan, Leland Lee  
+**Link:** https://news.21.co/quantifying-decentralization-e39db233c28e http://archive.is/EOYn8  
+**Date:** 2017/07/27  
 
 ***
 
