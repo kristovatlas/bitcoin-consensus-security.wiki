@@ -7,7 +7,7 @@
   * Link: https://news.21.co/quantifying-decentralization-e39db233c28e http://archive.is/EOYn8
   * Author: Balaji S. Srinivasan, Leland Lee
   * Date: 2017/07/27
-* State of the Bitcoin Network
+* [State of the Bitcoin Network](State-of-the-Bitcoin-Network)
   * Link: http://hackingdistributed.com/2017/02/15/state-of-the-bitcoin-network/ http://archive.is/bor9C
   * Author: Adem Efe Gencer, Emin Gün Sirer
   * Date: 2017/02/15
