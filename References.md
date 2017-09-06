@@ -1,4 +1,8 @@
 ## Mining (De-) centralization
+* Against the minimum majority measure
+  * Link: https://dtrt.org/posts/minimum-majority-measure/ http://archive.is/xsQn5
+  * Author: David A. Harding
+  * Date: 2017/07/28
 * Quantifying Decentralization
   * Link: https://news.21.co/quantifying-decentralization-e39db233c28e http://archive.is/EOYn8
   * Author: Balaji S. Srinivasan, Leland Lee
