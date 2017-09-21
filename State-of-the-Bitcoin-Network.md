@@ -49,7 +49,7 @@ TODO
   * "We have taken great pains to ensure that #1 and #2 errors are minimized."
   * "#3 is unlikely given what we know about the predominant client software and nodes' operational procedures."
   * "Conditions are sufficiently similar between last year's measurements and this year's such that measurement errors, to the extent they exist, would tend to cancel each other out."
-* Observation: Assuming "decentralization" was sufficient in 2016 and that costs scale linearly with block size, a 1.7x increase in bandwidth capacity suggests that blocks could increase 1.7x in size safely.
+* Observation: Assuming "decentralization" was sufficient in 2016 and that costs scale linearly with block size, a 70% increase in bandwidth capacity suggests that blocks could increase 70% in size safely.
   * Comment: Some costs to nodes and miners do not scale linearly, such as quadratic hashing of transaction inputs.
 * Observation: This study measured the entire P2P network, but it's possible that the capacity of miners did not increase the same way as the rest of the network between 2016 and 2017.
 * Observation: Provisioned bandwidth is only one of several possible metrics that could help to determine "safe" block sizes while maintaining other status quos.
