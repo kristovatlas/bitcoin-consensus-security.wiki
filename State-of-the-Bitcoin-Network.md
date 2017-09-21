@@ -40,7 +40,7 @@ TODO
 
 ![Median provisioned bandwidth 2016 to 2017](http://hackingdistributed.com/images/2017-bitcoin/provisioned-2016-2017.png)
 
-* Claim: Median provisioned bandwidth increased substantially between 2016 and 2017 by 1.7x from 33 Mbit/s to 56 Mbit/s
+* Claim: Median provisioned bandwidth increased substantially between 2016 and 2017 by 70% from 33 Mbit/s to 56 Mbit/s
 * Observation: Potential sources of error in the measurements include:
   * Possibility that the bottleneck on the path lies on the side of the measurement apparatus, and not the measured nodes
   * Possibility that other traffic near the measurement apparatus interferes with the measurements to make #1 true during a measurement
