@@ -63,6 +63,7 @@
 
 * Claim: The researchers used their measurement network to measure latency between their nodes and other nodes in the P2P network, using triangle inequality to estimate upper and lower bounds of latency between peers that do not belong to them.
 * Claim: Median latency between peers over IPv4 was 110ms in a network of 5.2 million P2P links
+* Comment: No data was published for median latency of IPv6 or Tor peers, which were 16% and 3% of observed peers respectively.
 
 ![Pairwise Minimum Network Ping Times](http://hackingdistributed.com/images/2017-bitcoin/ipv4NwPing.png)
 
