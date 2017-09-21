@@ -69,7 +69,9 @@
 
 ## Stale Peers
 
-TODO
+* Definition: A stale peer is one that is more than 1% behind in downloading blocks on the best chain.
+* Claim: During the observation period, 2.6% of IPv4 peers, 1% of IPv6 peers, and 0% of Tor peers were stale
+* Observation: The majority of stale peers exhibited behavior consistent with being indefinitely stuck due to software error rather than lack of provisioned bandwidth.
 
 ## Distribution of Mining Power
 
