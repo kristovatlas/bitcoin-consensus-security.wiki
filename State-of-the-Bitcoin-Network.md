@@ -7,7 +7,7 @@
 
 ## TL;DR
 
-TODO
+* Empirical measurements demonstrated a 70% increase in median provisioned bandwidth within the Bitcoin P2P network from 2016 to 2017.
 
 ## Intro
 
@@ -54,10 +54,15 @@ TODO
 * Observation: This study measured the entire P2P network, but it's possible that the capacity of miners did not increase the same way as the rest of the network between 2016 and 2017.
 * Observation: Provisioned bandwidth is only one of several possible metrics that could help to determine "safe" block sizes while maintaining other status quos.
   * Comment: [Bandwidth and latency are the two critical metrics that affect speed.](https://twitter.com/el33th4xor/status/831891381358518272) [Typically, latency is limited by geographic location and speed of light, but the pipes grow every year in bandwidth.](https://twitter.com/el33th4xor/status/831891882850390017)
+* Observation: Miners could have provisioned bandwidth atypical of the rest of the network; the authors of the study challenge other researchers to study this empirically.
+* Observation: We must consider variables outside of provisioned bandwidth when determining how different blocks impact resource utilization for actors in the P2P network.
 
 ## P2P Latency
 
-TODO
+* Claim: The researchers used their measurement network to measure latency between their nodes and other nodes in the P2P network, using triangle inequality to estimate upper and lower bounds of latency between peers that do not belong to them.
+* Claim: Median latency between peers over IPv4 was 110ms in a network of 5.2 million P2P links
+
+![Pairwise Minimum Network Ping Times](http://hackingdistributed.com/images/2017-bitcoin/ipv4NwPing.png)
 
 ## Stale Peers
 
