@@ -7,7 +7,9 @@
 
 ## TL;DR
 
-* Empirical measurements demonstrated a 70% increase in median provisioned bandwidth within the Bitcoin P2P network from 2016 to 2017.
+* Empirical measurements demonstrated:
+  * a 70% increase in median provisioned bandwidth within the Bitcoin P2P network from 2016 to 2017
+  * a median P2P latency of 110ms
 
 ## Intro
 
