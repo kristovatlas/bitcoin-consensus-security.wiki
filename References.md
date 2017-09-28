@@ -15,7 +15,7 @@
   * Link: http://www.truthcoin.info/blog/mining-threat-equilibrium/ | http://archive.is/u9OeD
   * Author: Paul Sztorc ("Truthcoin")
   * Date: 2017/01/29
-* The Mirage of Miner Centralization
+* [The Mirage of Miner Centralization](The-Mirage-of-Miner-Centralization)
   * Link: http://www.truthcoin.info/blog/mirage-miner-centralization/ | http://archive.is/8vY3J
   * Author: Paul Sztorc ("Truthcoin")
   * Date: 2017/01/28
