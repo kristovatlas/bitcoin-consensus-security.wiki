@@ -19,7 +19,7 @@
   * Link: http://www.truthcoin.info/blog/mirage-miner-centralization/ | http://archive.is/8vY3J
   * Author: Paul Sztorc ("Truthcoin")
   * Date: 2017/01/28
-* Problems Associated With Bitcoin Mining Centralization May Be Overstated
+* [Problems Associated With Bitcoin Mining Centralization May Be Overstated](Problems-Associated-With-Bitcoin-Mining-Centralization-May-Be-Overstated)
   * Link: https://bitcoinmagazine.com/articles/problems-associated-with-bitcoin-mining-centralization-may-be-overstated-1474917259/ | http://archive.is/GkmhU
   * Author: Kyle Torpey
   * Date: 2016/09/26
