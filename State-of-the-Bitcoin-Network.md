@@ -87,7 +87,10 @@ The authors make empirical measurements of the Bitcoin P2P network's bandwidth c
 
 ## Conclusions
 
-TODO
+This study measured a series of metrics concerning resource capacity and consumption in the Bitcoin P2P network. Along the metrics measured, the authors found:
+* There was a downward trend in the ratio of capacity over consumption, e.g. for median provisioned bandwidth.
+* There was a downward trend in some metrics related to the notion of "mining centralization" during 2016.
+* Based on the measurements gathered, an increase in the maximum requirements for running the Bitcoin software (such as maximum block size) is justifiable.
 
 ## Links to Discussion
 
