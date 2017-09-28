@@ -7,11 +7,12 @@
 
 ## TL;DR
 
-The authors make empirical measurements of the Bitcoin P2P network's bandwidth capacity over time, and advocate for making engineering decisions (e.g. maximum block size) using objective metrics.
+The authors make empirical measurements of the Bitcoin P2P network's bandwidth capacity over time, and advocate for making engineering decisions (e.g. maximum block size) using objective metrics. Based on their measurements, the authors suggest that the Bitcoin block size could have been safely raised by at least 70% between 2016 and 2017, ignoring deployment concerns.
 
 * Empirical measurements demonstrated:
   * a 70% increase in median provisioned bandwidth within the Bitcoin P2P network from 2016 to 2017
   * a median P2P latency of 110ms
+  * the most successful miner during Q4&Q4 of 2016 had less than 20% of blocks
 
 ## Intro
 
@@ -103,4 +104,6 @@ Real-world Blockchain Deployments". [ [slides](https://cyber.stanford.edu/sites/
 
 ## Criticisms
 
-TODO
+1. Median provisioned bandwidth measurements do not necessarily indicate how broadly the computers constrained by that bandwidth is controlled. In the extreme example, a small number of co-located, government-operated data centers could provide a high median provisioned bandwidth, but serve as a poor measurement to address security concerns about malicious behavior by those data centers. Additional metrics may be required to address these concerns.
+2. Median provisioned bandwidth may not be the primarily bottleneck with respect to mining and transaction verification. Additional measurements of resource capacity and consumption such as CPU and memory may be required to address these concerns.
+3. The data collection methodology and raw data collected were not open sourced, and have not been independently reproduced by other researchers to date.
