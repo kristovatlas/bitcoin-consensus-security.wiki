@@ -7,6 +7,8 @@
 
 ## TL;DR
 
+The authors make empirical measurements of the Bitcoin P2P network's bandwidth capacity over time, and advocate for making engineering decisions (e.g. maximum block size) using objective metrics.
+
 * Empirical measurements demonstrated:
   * a 70% increase in median provisioned bandwidth within the Bitcoin P2P network from 2016 to 2017
   * a median P2P latency of 110ms
@@ -75,7 +77,12 @@
 
 ## Distribution of Mining Power
 
-TODO
+* Claim: Data about mining pool shares were collected by the authors over a year.
+* Observation: Bitcoin miners can include arbitrary data in blocks they mine up to a certain length; this often includes text that ostensibly identifies the entity who mined the block, if not the entities who provided the hash power to mine the block.
+* Claim: Bitcoin miners voluntarily provide the identity information in mined blocks consistently enough to uniquely identify miners and compare their share of mined blocks.
+* Observation: Entities with hash power form pools to collectively mine blocks, and pools compete with one another to attract miners. Therefore, one measurement of the share of hash power in the network is to see which pool mines a block. Note that some pools appear to be formed solely by hardware owned by a single corporation, whereas other pools appear to consist of contributions from many individuals.
+* Claim: The results of the authors' measurement "show that the weekly mining power of a single miner has never exceeded the 30% of the overall mining power in 2016," where a "mining power" is an entity with a consistent identifying flag in mined block data.
+* Claim: The results of the authors' measure show that during Q3 and Q4 of 2016 "the highest mining power has consistently been under the 20% range."
 
 ## Conclusions
 
@@ -86,6 +93,8 @@ TODO
 * https://www.reddit.com/r/Bitcoin/comments/5u85ou/state_of_the_bitcoin_network_hacking_distributed/ http://archive.is/6i2Lm
   * Good question: "What I'd like to know is whether the change in the median bandwidth of the nodes is due to relative increase in the number of nodes provisioned in datacenters or a relative decrease due to attrition of non-datacenter nodes. Do the authors have a theory?"
   * [Response](https://twitter.com/el33th4xor/status/831935652409139204): "good question, we are looking at it. we have no conjecture as of now."
+* The findings in this post were also presented in a talk entitled "Miniature World: Measuring and Replicating
+Real-world Blockchain Deployments". [ [slides](https://cyber.stanford.edu/sites/default/files/efegencer.pdf) ] [ [video](https://www.youtube.com/watch?v=89Cujo_Czg4) ]
 
 ## Relevant Outside Observations & Phenomena
 
